@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jennisey Ramírez Romero - Atención al cliente/Asistente Virtual</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+            --text-color: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 1rem;
+        }
+        
+        .header-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            margin-top: 1rem;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        section {
+            padding: 3rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            margin: 0.5rem auto;
+        }
+        
+        .experience-grid, .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .experience-card, .skill-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .experience-card:hover, .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .experience-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .skill-card {
+            text-align: center;
+        }
+        
+        .skill-icon {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <!-- Espacio para foto de perfil (reemplazar con imagen real) -->
+            <div class="img-placeholder" style="width:150px; height:150px; border-radius:50%; background:#ddd; margin:0 auto; display:flex; align-items:center; justify-content:center; color:#777; border:5px solid rgba(255,255,255,0.3)">
+                Foto de perfil
+            </div>
+            <div class="header-content">
+                <h1>Jennisey Ramírez Romero</h1>
+                <p class="tagline">Atención al cliente / Asistente Virtual</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>29 años</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>Cuba</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>+5354217408</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>jenniseyramirez@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Experiencia</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <h3>Controlador Aéreo</h3>
+                    <p>Más de 4 años de experiencia en atención al cliente en el ámbito de control aéreo, demostrando habilidades excepcionales de comunicación y manejo de situaciones de alta presión.</p>
+                </div>
+                <div class="experience-card">
+                    <h3>Licenciada en Educación</h3>
+                    <p>Graduada en Educación en Lengua Inglesa, con sólidos conocimientos lingüísticos y pedagógicos para la enseñanza efectiva del idioma.</p>
+                </div>
+                <div class="experience-card">
+                    <h3>Especialista en Microsoft Office</h3>
+                    <p>Certificada en el dominio de Microsoft Office, con habilidades avanzadas en las herramientas esenciales de productividad y comunicación empresarial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Competencias</h
